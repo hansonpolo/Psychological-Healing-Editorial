@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sushi",
+    "name": "苏轼",
+    "role": "散文家",
+    "recruited_time": "2026-06-14 21:51:41"
+  },
+  {
+    "id": "luxun",
+    "name": "鲁迅",
+    "role": "专栏作家",
+    "recruited_time": "2026-06-14 21:51:46"
+  },
+  {
+    "id": "vangogh",
+    "name": "梵高",
+    "role": "插图师",
+    "recruited_time": "2026-06-14 21:51:50"
+  },
+  {
+    "id": "libai",
+    "name": "李白",
+    "role": "散文家",
+    "recruited_time": "2026-06-14 21:51:55"
+  }
+]

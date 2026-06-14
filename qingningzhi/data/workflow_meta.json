@@ -1,0 +1,573 @@
+{
+  "works": {
+    "libai_2026-06-02_12-56-19": {
+      "workflow_history": [
+        {
+          "role": "author",
+          "action": "创作完成",
+          "time": "2026-06-02T12:56:19",
+          "comment": ""
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-02T21:35:32.368968",
+          "comment": "作者主动提交审核"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T00:03:16.255156",
+          "comment": "作者主动提交审核"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T00:03:31.830643",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        }
+      ],
+      "status": "illustration",
+      "review_result": {
+        "conclusion": "通过",
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足",
+        "raw_output": "审核结论：通过\n\n视觉风格：国风治愈  \n统一色调：暖黄色  \n构图要求：留白充足  \n\n不适用  \n梵高印象派  \n水墨写意"
+      },
+      "review_time": "2026-06-05T00:03:19.305851",
+      "visual_standard": {
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足"
+      }
+    },
+    "libai_2026-05-26_23-27-21": {
+      "workflow_history": [
+        {
+          "role": "author",
+          "action": "创作完成",
+          "time": "2026-05-26T23:27:21",
+          "comment": ""
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T00:37:46.979536",
+          "comment": "作者主动提交审核"
+        }
+      ],
+      "status": "review",
+      "review_result": {
+        "conclusion": "通过",
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足",
+        "raw_output": "审核结论：通过\n\n视觉风格：国风治愈  \n统一色调：暖黄色  \n构图要求：留白充足、主体居中"
+      },
+      "review_time": "2026-06-05T00:37:47.502975"
+    },
+    "libai_2026-06-02_18-39-32": {
+      "workflow_history": [
+        {
+          "role": "author",
+          "action": "创作完成",
+          "time": "2026-06-02T18:39:32",
+          "comment": ""
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-02T21:42:18.294144",
+          "comment": "作者主动提交审核"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-02T21:46:48.285983",
+          "comment": "作者主动提交审核"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-02T22:04:13.918561",
+          "comment": "作者主动提交审核"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-04T23:55:31.427563",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T00:04:05.021677",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T00:41:00.992850",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T00:41:10.002367",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T11:29:01.431310",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T11:29:18.956708",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T11:30:12.506456",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T11:35:52.466171",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:02:41.152613",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:36:31.903301",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:36:41.706485",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:36:52.032427",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T17:52:49.722388",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T17:53:07.227285",
+          "comment": "从 illustration 变更为 layout"
+        }
+      ],
+      "status": "layout",
+      "review_result": {
+        "conclusion": "通过",
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足",
+        "raw_output": "审核结论：通过\n\n视觉风格：国风治愈\n统一色调：暖黄色\n构图要求：留白充足/主体居中/满版构图"
+      },
+      "review_time": "2026-06-02T22:04:18.063156",
+      "visual_standard": {
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足"
+      },
+      "illustration_artist": "国风默认",
+      "illustration_plan": {
+        "theme": "静谧山谷之风",
+        "composition": "- 山谷中央：画面中心描绘一片静谧的山谷，背景远处山峦环绕。\n- 画面左侧：晨光洒落的小径，几只鸟儿悠闲地在空中飞翔，轻触画面底部边缘。\n- 画面右侧：晚霞映衬下的牧童悠扬吹笛场景，位于画面顶部，靠近上边界处。\n- 山谷上方：天空中飘荡的柔和白云，象征风的存在，与山谷环境融为一体。",
+        "color": "- 晚霞和星空采用浅粉色、淡紫色等渐变色，增加画面的梦幻感。",
+        "light": " 晚霞和星空采用浅粉色、淡紫色等渐变色，增加画面的梦幻感。",
+        "sd_prompt": "```\nA tranquil valley scene with warm yellow color palette and soft, gentle lighting. The composition is composed of a calm environment surrounded by mountains and trees. Bright morning light gently shines on the ground, creating shadows that add depth to the picture. Multiple birds in mid-flight are scattered throughout the valley, adding life and vitality. In the distance, a shepherds boy plays his flute under the warm evening sky, giving off a sense of tranquility and hope. The overall effect is serene yet rich with details.\n```",
+        "negative_prompt": "```\nNo mountains or trees in the scene. No birds flying or playing flutes. No direct sun rays/shadows. Neutral colors such as grey or black should not appear in the picture. Avoid overly detailed textures, focus on a simple and soothing atmosphere.\n```"
+      }
+    },
+    "libai_2026-06-02_18-25-14": {
+      "status": "layout",
+      "workflow_history": [
+        {
+          "role": "editor",
+          "action": "退回修改",
+          "time": "2026-06-02T22:04:39.975072",
+          "comment": "需要进一步完善"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-02T22:04:42.971615",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-02T22:20:45.303921",
+          "comment": "作者主动提交审核"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-02T22:20:58.768199",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-03T10:56:30.199493",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T00:05:19.315407",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T00:36:48.387168",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T10:14:00.338108",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T11:08:05.005773",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T18:12:17.330336",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:12:33.388378",
+          "comment": "从 illustration 变更为 layout"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:12:54.930534",
+          "comment": "从 layout 变更为 layout"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:13:15.579992",
+          "comment": "从 layout 变更为 layout"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:13:35.097880",
+          "comment": "从 layout 变更为 layout"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:14:08.212745",
+          "comment": "从 layout 变更为 layout"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:14:25.736324",
+          "comment": "从 layout 变更为 layout"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:14:52.169231",
+          "comment": "从 layout 变更为 layout"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:15:14.262171",
+          "comment": "从 layout 变更为 layout"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T18:15:32.357753",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:15:43.050369",
+          "comment": "从 layout 变更为 layout"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T18:16:11.712380",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T18:16:28.430177",
+          "comment": "从 layout 变更为 layout"
+        }
+      ],
+      "visual_standard": {
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足"
+      },
+      "review_result": {
+        "conclusion": "通过",
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足",
+        "raw_output": "审核结论：通过\n\n视觉风格：国风治愈  \n统一色调：暖黄色  \n构图要求：留白充足"
+      },
+      "review_time": "2026-06-02T22:20:48.989444",
+      "illustration_artist": "梵高",
+      "illustration_plan": {
+        "theme": "静谧山谷中的风与时光",
+        "composition": "- 山谷全景作为背景，留出足够的空间。\n- 轻微的笔触勾勒山谷轮廓和远方的山峦。\n- 中景放置一只松鼠轻快地跳跃，留下清脆声响。\n- 近景描绘一束溪流中的晶莹珍珠，被光芒照亮。\n- 人物位于画面中心偏左的位置，与背景形成对比，表情宁静且专注。",
+        "color": "- 主色调：暖黄色\n- 辅助色1：淡蓝色\n- 辅助色2：深绿色",
+        "light": "- 整体光线柔和而温暖，通过谷中溪流的反光照亮静谧区域。\n- 远处山峦被淡淡的蓝光渲染，营造出朦胧且神秘的效果。\n- 人物面部和松鼠耳朵细节由橙黄色点缀，增加画面生动感。\n",
+        "sd_prompt": "梵高风格，温暖而宁静的山谷主题插图。使用暖黄作为主色调，辅以淡蓝色和深绿色。构图中包含一只活泼的松鼠跳跃过清澈溪流中的晶莹珍珠。画面充满治愈感.不要人物，只要风景\n```",
+        "negative_prompt": "```\n不包含任何与梵高风格不符或过于写实的内容，如人物面部细节刻画复杂、色彩对比度强、使用了大量明暗变化的阴影效果等。\n```"
+      }
+    },
+    "libai_2026-06-02_19-47-11": {
+      "workflow_history": [
+        {
+          "role": "author",
+          "action": "创作完成",
+          "time": "2026-06-02T19:47:11",
+          "comment": ""
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-02T22:05:43.774093",
+          "comment": "作者主动提交审核"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T00:36:02.642212",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T00:57:30.737875",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T01:02:22.604364",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T10:16:17.742863",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T10:43:22.330375",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T11:33:07.188393",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T11:33:25.968600",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:08:43.798231",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:09:05.423617",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:09:32.794562",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:09:45.362473",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:47:27.573188",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T12:51:45.680643",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T13:15:37.072485",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T13:15:47.363746",
+          "comment": "手动保存插图方案"
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T13:16:01.750962",
+          "comment": "从 illustration 变更为 layout"
+        }
+      ],
+      "status": "layout",
+      "review_result": {
+        "conclusion": "通过",
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足",
+        "raw_output": "审核结论：通过\n\n视觉风格：国风治愈  \n统一色调：暖黄色  \n构图要求：留白充足  \n主体居中"
+      },
+      "review_time": "2026-06-02T22:05:44.299314",
+      "visual_standard": {
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足"
+      },
+      "illustration_artist": "国风默认",
+      "illustration_plan": {
+        "theme": "宁静治愈，心灵疗愈",
+        "composition": "溪流、古树、石桌与书本、松鼠、鸟儿点缀其中，背景留白充足\n主题情感：宁静治愈，心灵疗愈",
+        "color": "暖黄色+淡绿色+墨绿色",
+        "light": "效果：夕阳余晖洒落，谷中散落金色光芒，营造温馨氛围\n愿你心怀感激地来到这片静谧山谷，\n带来一颗纯真的心，轻轻地呼吸、倾听。\n在这里找寻生命的真谛和希望，\n让心灵得到治愈和慰藉。\n",
+        "sd_prompt": "溪流、古树、石桌与书本、松鼠、鸟儿点缀其中，背景留白充足",
+        "negative_prompt": "不要出现人物、文字、城市景观、科技产品等元素\n"
+      }
+    },
+    "libai_2026-06-02_12-55-51": {
+      "workflow_history": [
+        {
+          "role": "author",
+          "action": "创作完成",
+          "time": "2026-06-02T12:55:51",
+          "comment": ""
+        },
+        {
+          "role": "author",
+          "action": "提交审核",
+          "time": "2026-06-05T10:29:10.326931",
+          "comment": "作者主动提交审核"
+        },
+        {
+          "role": "editor",
+          "action": "审核通过+生成视觉规范",
+          "time": "2026-06-05T18:00:36.206125",
+          "comment": "视觉风格: 国风治愈, 色调: 暖黄色, 构图: 留白充足"
+        },
+        {
+          "role": "illustrator",
+          "action": "更新插图方案",
+          "time": "2026-06-05T18:01:35.218349",
+          "comment": "手动保存插图方案"
+        }
+      ],
+      "status": "illustration",
+      "review_result": {
+        "conclusion": "通过",
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足",
+        "raw_output": "审核结论：通过\n\n视觉风格：国风治愈\n\n统一色调：暖黄色\n\n构图要求：留白充足，主体居中"
+      },
+      "review_time": "2026-06-05T10:29:10.925088",
+      "visual_standard": {
+        "style": "国风治愈",
+        "color": "暖黄色",
+        "composition": "留白充足"
+      },
+      "illustration_artist": "国风默认",
+      "illustration_plan": {
+        "theme": "心灵的抚慰",
+        "composition": "- 画面左侧放置一张精致的小书桌，桌上摆着一本打开的诗集或书法本，旁边是一盆生机勃勃的小花。\n- 中间位置是窗边一景：几片绿叶轻摇、小猫在窗台上晒太阳，窗外景色由远处连绵起伏的山峦至近处盛开的花朵逐渐过渡，营造出一种自然与生活相融合的画面感。\n- 右侧空间布置一张简约舒适的躺椅，四周摆放着各种姿态各异的小花与植物，角落里放置一盏温暖的夜灯。",
+        "color": "",
+        "light": "- 局部高光效果：窗边小猫、小花上的阳光斑点以及远处山峦的层次感。",
+        "sd_prompt": "",
+        "negative_prompt": ""
+      }
+    },
+    "sushi_2026-06-05_00-21-20": {
+      "workflow_history": [
+        {
+          "role": "author",
+          "action": "创作完成",
+          "time": "2026-06-05T00:21:20",
+          "comment": ""
+        }
+      ],
+      "status": "draft"
+    },
+    "sushi_2026-06-14_21-52-31": {
+      "workflow_history": [
+        {
+          "role": "author",
+          "action": "创作完成",
+          "time": "2026-06-14T21:52:31",
+          "comment": ""
+        }
+      ],
+      "status": "draft"
+    }
+  }
+}
